@@ -1,26 +1,44 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=28&duration=2000&pause=500&color=00FF00&background=00000000&width=520&height=100&multiline=true&lines=Welcome+to+HermiTech+Holdings;Engineering+the+Edge+of+Automation+%26+Intelligence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=28&duration=2000&pause=500&color=00FF00&background=00000000&width=520&height=100&multiline=true&lines=Welcome+to+HermiTech+Holdings;Build.+Automate.+Secure." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/HermiTech-LLC/.github/blob/main/IMG_7656.PNG?raw=true" alt="HermiTech Innovations">
+  <img src="https://raw.githubusercontent.com/HermiTech-L3C/.github/main/IMG_7656.PNG" alt="HermiTech" width="70%">
 </p>
 
-## Welcome to the Hub at **HermiTech Holdings**
+## HermiTech Holdings
 
-Where applied robotics meets decentralized intelligence.
+**Software for machines that have to work the first time.**
 
-At HermiTech Holdings, our primary mission is building intelligent, adaptive systems—spanning physical robotics, programmable agents, and autonomous control frameworks. We focus on advanced simulation, real-world deployment, and scalable reinforcement learning for dynamic environments.
+HermiTech builds a vertically integrated stack for robotics and embedded engineering: a language, the workbench that tests it, an operating system that runs it, and an AI that writes it. Around that core we build secure collaboration and the security tooling we use ourselves.
 
-Our core remains robotics, but recent expansions into DeFi and programmable economies reflect a broader ambition: systems that **think, decide, and act**—whether on-chain or in the real world.
+---
 
-We explore:
-- Robotics with integrated RL and physics-based modeling  
-- Genetic programming for control and tuning  
-- Flash loan arbitrage automation with contract-level intelligence  
-- RecursiveLeverageProfitMaximizer for safe recursive DeFi leverage
+### 🧱 What we build
 
-Our work blends computation with embodiment—designing agents that evolve across digital and physical domains with real-time responsiveness and strategic autonomy.
+| Lane | Product | What it is |
+|---|---|---|
+| **Language** | **Tulpa** | A systems language for robots and microcontrollers: contracts and proofs, state machines, units, native builds for RP2040, ESP32, Cortex-M and RISC-V, and MuJoCo co-simulation. |
+| **Workbench** | [**.RAV IDE**](https://github.com/LoQiseaking69/dotRAV_IDE) | The engineering IDE for Tulpa (formerly HermiSim): editor and LSP, physics co-sim, RTL waveforms, proofs, firmware build and deploy. |
+| **AI** | **Tulpa AI** | A fine-tuned model that writes, explains and fixes Tulpa code. |
+| **OS** | [**SephOS**](https://github.com/LoQiseaking69/Seph-OS) | An experimental Rust/Python OS with a bootable live ISO, a HermiTech desktop and Tulpa built in. |
+| **Collaboration** | **LoQi** | An end-to-end encrypted coworking platform. |
+| **Learning** | [**TulpaTutor**](https://github.com/LoQiseaking69/TulpaTutor) | Learn Tulpa on web, Android and iOS, with the real runtime running on your device. |
+
+### 🔐 Security & tooling
+
+- A 20-tool penetration-testing MCP framework for agent-driven security work
+- [**HT-Serve**](https://github.com/LoQiseaking69/HT-Serve): an HTTPS live-reload dev server with API routing and an agent suite
+- [**QEMU CLI Toolkit**](https://github.com/LoQiseaking69/QEMU-CLI_tool): VM creation, snapshots and OVA import from one menu
+- Curated forks of the recon and assessment tools we rely on, kept here in the org
+
+### 🎯 Focus areas
+
+- Robotics and embodied AI, from simulation to firmware
+- Formal verification and safety guarantees for control code
+- Native compilation across desktop, embedded and MCU targets
+- On-device and domain-tuned language models
+- Offensive security and secure-by-default infrastructure
 
 ---
 

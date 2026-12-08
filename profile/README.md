@@ -44,5 +44,4 @@ HermiTech builds a vertically integrated stack for robotics and embedded enginee
 
 **Contact & Contributions**  
 GitHub: [@LoQiseaking69](https://github.com/LoQiseaking69)  
-Email: [REEL0112358.13@proton.me](mailto:REEL0112358.13@proton.me)  
 <p align="left"><img src="https://komarev.com/ghpvc/?username=HermitTech-LLC&label=Visitors&color=blueviolet&style=flat-square" alt="HermitTech-LLC" /></p>

@@ -21,7 +21,7 @@ HermiTech builds a vertically integrated stack for robotics and embedded enginee
 | **Language** | **Tulpa** | A systems language for robots and microcontrollers: contracts and proofs, state machines, units, native builds for RP2040, ESP32, Cortex-M and RISC-V, and MuJoCo co-simulation. |
 | **Workbench** | [**.RAV IDE**](https://github.com/LoQiseaking69/dotRAV_IDE) | The engineering IDE for Tulpa (formerly HermiSim): editor and LSP, physics co-sim, RTL waveforms, proofs, firmware build and deploy. |
 | **AI** | **Tulpa AI** | A fine-tuned model that writes, explains and fixes Tulpa code. |
-| **OS** | [**SephOS**](https://github.com/LoQiseaking69/Seph-OS) | An experimental Rust/Python OS with a bootable live ISO, a HermiTech desktop and Tulpa built in. |
+| **OS** | [**SephOS**](https://github.com/LoQiseaking69/Seph-OS) | A security-first OS written in Tulpa, with a HermiTech desktop, .RAV IDE and Tulpa built in. Free on your own hardware, or streamed from a cloud GPU with SephOS Cloud (early access, from $35/mo). |
 | **Collaboration** | **LoQi** | An end-to-end encrypted coworking platform. |
 | **Learning** | [**TulpaTutor**](https://github.com/LoQiseaking69/TulpaTutor) | Learn Tulpa on web, Android and iOS, with the real runtime running on your device. |
 

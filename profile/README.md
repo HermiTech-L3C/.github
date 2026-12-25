@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=28&duration=2000&pause=500&color=00FF00&background=00000000&width=520&height=100&multiline=true&lines=Welcome+to+HermiTech+Holdings;Build.+Automate.+Secure." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=28&duration=2000&pause=500&color=00FF00&background=00000000&width=520&height=100&multiline=true&lines=Welcome+to+HermiTech+Holdings+LLC;Build.+Automate.+Secure." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HermiTech-L3C/.github/main/IMG_7656.PNG" alt="HermiTech" width="70%">
+  <img src="https://raw.githubusercontent.com/HermiTech-L3C/.github/main/hermitech-holdings-llc.png" alt="HermiTech Holdings LLC logo" width="45%">
 </p>
 
-## HermiTech Holdings
+## HermiTech Holdings LLC
 
 **Software for machines that have to work the first time.**
 
